@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "name": "AirPods Pro",
+    "subtitle": "Sihirli bir deneyim.",
+    "description": "Aktif Gürültü Engelleme ve Şeffaf Mod ile müziğe odaklanın. Apple tasarımı H2 çip, üstün ses kalitesi sunar.",
+    "price": 9349.0,
+    "imageUrl": "assets/images/airpods_pro.jpg",
+    "specs": {
+      "SES": "H2 Çip",
+      "RENK": "Beyaz",
+      "PİL": "6 Saat"
+    }
+  },
+  {
+    "id": 2,
+    "name": "iPhone 15 Pro",
+    "subtitle": "Titanyum tasarım.",
+    "description": "Havacılık ve uzay endüstrisi standartlarında titanyum tasarım. Şimdiye kadarki en güçlü iPhone kamerası ve A17 Pro çip.",
+    "price": 74999.0,
+    "imageUrl": "assets/images/iphone_15_pro.png",
+    "specs": {
+      "EKRAN": "6.1 inç",
+      "ÇİP": "A17 Pro",
+      "RENK": "Mavi"
+    }
+  },
+  {
+    "id": 3,
+    "name": "MacBook Pro 14\"",
+    "subtitle": "Güç merkezi.",
+    "description": "M3 Pro çip ile en zorlu projelerin üstesinden gelin. Liquid Retina XDR ekran ile muazzam görüntü kalitesi.",
+    "price": 89900.0,
+    "imageUrl": "assets/images/macbook_pro.png",
+    "specs": {
+      "EKRAN": "14 inç",
+      "ÇİP": "M3 Pro",
+      "BELLEK": "18GB"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Apple Watch Ultra 2",
+    "subtitle": "Sınırları zorla.",
+    "description": "En yetenekli ve en dayanıklı Apple Watch. Zorlu koşullar için tasarlandı.",
+    "price": 39999.0,
+    "imageUrl": "assets/images/apple_watch.png",
+    "specs": {
+      "KASA": "49mm",
+      "PİL": "36 Saat",
+      "SU": "100m"
+    }
+  },
+  {
+    "id": 5,
+    "name": "iPad Pro M4",
+    "subtitle": "İnce ve güçlü.",
+    "description": "Dünyanın en gelişmiş ekranına sahip tableti. İnanılmaz incelik ve M4 çipin gücü.",
+    "price": 45000.0,
+    "imageUrl": "assets/images/ipad_pro.png",
+    "specs": {
+      "EKRAN": "11 inç",
+      "ÇİP": "M4",
+      "RENK": "Siyah"
+    }
+  },
+  {
+    "id": 6,
+    "name": "AirPods Max",
+    "subtitle": "Yüksek sadakat.",
+    "description": "Eşi benzeri olmayan bir dinleme deneyimi tasarlandı. Birinci sınıf ses kalitesi.",
+    "price": 24500.0,
+    "imageUrl": "assets/images/airpods_max.png",
+    "specs": {
+      "BOYUT": "Kulak Üstü",
+      "SES": "H1 Çip",
+      "RENK": "Gümüş"
+    }
+  },
+  {
+    "id": 7,
+    "name": "HomePod Mini",
+    "subtitle": "Küçük dev.",
+    "description": "Beklenmedik derecede büyük ses sunan inovasyonlarla dolu. Her odaya uygun tasarım.",
+    "price": 4200.0,
+    "imageUrl": "assets/images/homepod_mini.png",
+    "specs": {
+      "BOYUT": "3.3 inç",
+      "SES": "360 Derece",
+      "RENK": "Sarı"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Apple TV 4K",
+    "subtitle": "Sinematik deneyim.",
+    "description": "En iyi içerikler, en iyi görüntü kalitesiyle evinizde. A15 Bionic çip hızı.",
+    "price": 6500.0,
+    "imageUrl": "assets/images/apple_tv.png",
+    "specs": {
+      "GÖRÜNTÜ": "4K HDR",
+      "ÇİP": "A15 Bionic",
+      "SES": "Dolby Atmos"
+    }
+  }
+]
